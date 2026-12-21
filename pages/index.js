@@ -133,7 +133,7 @@ export default function Home({ reads }) {
             stack="Solidity • ERC721 • ERC1155 • Next.js"
           />
           <Experience
-            href="https://kineticspectru.ms/"
+            href="https://kineticspectrums.bonhomme.lol/"
             image="/kineticspectrum.png"
             side="2022"
             title="Kinetic Spectrums"
