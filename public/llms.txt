@@ -13,7 +13,7 @@
 - [Podpod](https://podpod.me): generate podcasts from articles and newsletters.
 - [Dolenn](https://www.instagram.com/dolenn.bzh): hot sauces made in Brittany.
 - [Offline Nostalgia](https://offline-nostalgia.bonhomme.lol): generative art around the offline era.
-- [Kinetic Spectrums](https://kineticspectru.ms/): generative on-chain NFTs.
+- [Kinetic Spectrums](https://kineticspectrums.bonhomme.lol/): generative on-chain NFTs.
 
 ## Links
 - [Website](https://bonhomme.lol/)
