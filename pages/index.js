@@ -126,6 +126,7 @@ export default function Home({ reads }) {
             stack="Solidity • IYK Chips • fully onchain"
           />
           <Experience
+            href="https://github.com/untitled-family/tamiko-monorepo/tree/develop"
             image="/tamiko.svg"
             side="Paused"
             title="Tamiko"
